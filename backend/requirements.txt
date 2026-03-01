@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+python-dotenv
+duckdb
+pandas
+anthropic
+fastapi-users[sqlalchemy]
+python-jose
+passlib[bcrypt]
+python-multipart
